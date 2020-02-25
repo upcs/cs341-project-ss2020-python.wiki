@@ -1,1 +1,0 @@
-[Vuetify Base Template](https://v15.vuetifyjs.com/en/framework/default-markup)
