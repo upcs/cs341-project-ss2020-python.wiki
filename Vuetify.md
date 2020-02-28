@@ -3,3 +3,7 @@
 
 
 ### [Typography](https://vuetifyjs.com/en/styles/typography)
+
+
+### [Dialog](https://vuetifyjs.com/en/components/dialogs)
+- A popup when a button is pressed. Maybe use it on contact form submission to remind user on privacy policy. Or on first home page load warning using on privacy policy (then save as cookie that the user read it)
